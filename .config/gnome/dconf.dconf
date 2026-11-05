@@ -1,8 +1,11 @@
 [apps/update-manager]
 check-new-release-ignore='resolute'
 first-run=false
-launch-count=17
-launch-time=int64 1792764276
+launch-count=18
+launch-time=int64 1793418385
+show-details=true
+window-height=400
+window-width=555
 
 [com/mattjakeman/ExtensionManager]
 height=294
@@ -12,7 +15,7 @@ sort-enabled-first=true
 width=360
 
 [com/ubuntu/update-notifier]
-release-check-time=uint32 1792583952
+release-check-time=uint32 1793855398
 
 [net/launchpad/plank/docks/dock1]
 dock-items=['thunderbird_thunderbird.dockitem', 'org.remmina.Remmina.dockitem', 'org.gnome.eog.dockitem', 'org.gnome.Calendar.dockitem', 'org.gnome.Totem.dockitem', 'app.zen_browser.zen.dockitem', 'org.gnome.Totem-1.dockitem']
@@ -48,7 +51,7 @@ source-units='degree'
 target-currency=''
 target-units='radian'
 window-maximized=false
-window-size=(360, 491)
+window-size=(360, 503)
 word-size=64
 
 [org/gnome/clocks]
@@ -60,7 +63,7 @@ panel-id='world'
 size=(870, 690)
 
 [org/gnome/control-center]
-last-panel='wifi'
+last-panel='ubuntu'
 window-state=(980, 640, true)
 
 [org/gnome/deja-dup]
@@ -103,7 +106,7 @@ enable-animations=true
 font-name='SF Pro Display 11'
 gtk-key-theme='Default'
 gtk-theme='WhiteSur-Dark'
-icon-theme='DMZ-Black'
+icon-theme='Yaru-blue'
 monospace-font-name='Monospace 11'
 show-battery-percentage=true
 
@@ -328,7 +331,7 @@ ignore-ca-cert=true
 ignore-phase2-ca-cert=false
 
 [org/gnome/portal/filechooser/app.zen_browser.zen]
-last-folder-path='/home/karan/Videos/Screencasts'
+last-folder-path='/media/karan/Stuff/Coding files/VIT-syllabus/C'
 
 [org/gnome/portal/filechooser/code]
 last-folder-path='/media/karan/Stuff/Coding files/VIT-syllabus/C'
@@ -406,7 +409,7 @@ disable-extension-version-validation=true
 disabled-extensions=['wack-lockscreen-clock@rinzler69-wastaken.github.com', 'ubuntu-dock@ubuntu.com', 'background-logo@fedorahosted.org', 'MacPeek@gamalsherif1.github.io', 'compiz-windows-effect@hermes83.github.com', 'rounded-window-corners@fxgn', 'tiling-assistant@ubuntu.com', 'ding@rastersoft.com']
 enabled-extensions=['dash-to-dock@micxgx.gmail.com', 'dock-from-dash@fthx', 'lockscreen-extension@pratap.fastmail.fm', 'dash-to-dock-workaround@popov895.ukr.net', 'just-perfection-desktop@just-perfection', 'tilingshell@ferrarodomenico.com', 'caffeine@patapon.info', 'azclock@azclock.gitlab.com', 'immich-wallpaper@nokichan.github.io', 'shaderpaper@fogyverse.in', 'Move_Clock@rmy.pobox.com', 'dash2dock-lite@icedman.github.com', 'screensaver@rmacordeiro', 'wack-shell@rinzler69-wastaken.github.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'logomenu@aryan_k', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'top-bar-organizer@julian.gse.jsts.xyz', 'hotedge@jonathan.jdoda.ca', 'fullscreen-hot-corner@sorrow.about.alice.pm.me', 'show-desktop-hot-corner@jvjacq.com', 'blur-my-shell@aunetx', 'rounded-windows@marcosgt.github.io', 'runcat@kolesnikov.se', 'cputemp@tdolan21.github.io', 'fw-fanctrl@ayuso.me']
 favorite-apps=['app.zen_browser.zen.desktop', 'code.desktop', 'org.gnome.Nautilus.desktop']
-last-selected-power-profile='power-saver'
+last-selected-power-profile='performance'
 welcome-dialog-last-shown-version='46.0'
 
 [org/gnome/shell/app-switcher]
@@ -445,9 +448,9 @@ font-size=32
 name='Date Label'
 
 [org/gnome/shell/extensions/blur-my-shell]
-pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'wave'>, 'id': <'effect_c3b25f2f-9369-4933-8a21-7e7f9c39d9f1'>, 'params': <@a{sv} {}>}>, <{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}}
+pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'wave'>, 'id': <'effect_c3b25f2f-9369-4933-8a21-7e7f9c39d9f1'>, 'params': <@a{sv} {}>}>, <{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}}
 rounded-blur-found=false
-settings-version=7
+settings-version=8
 
 [org/gnome/shell/extensions/blur-my-shell/appfolder]
 pipeline='pipeline_default'
@@ -741,7 +744,7 @@ sort-column='name'
 sort-directories-first=true
 sort-order='descending'
 type-format='category'
-view-type='grid'
+view-type='list'
 window-size=(819, 372)
 
 [org/gtk/settings/color-chooser]
