@@ -114,6 +114,7 @@ audio/x-mod=org.gnome.Rhythmbox3.desktop
 audio/x-s3m=org.gnome.Rhythmbox3.desktop
 audio/x-stm=org.gnome.Rhythmbox3.desktop
 audio/x-xm=org.gnome.Rhythmbox3.desktop
+x-scheme-handler/postman=Postman.desktop
 
 [Added Associations]
 x-scheme-handler/antigravity=antigravity.desktop;

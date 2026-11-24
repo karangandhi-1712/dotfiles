@@ -136,3 +136,11 @@ export PATH=/home/karan/.opencode/bin:$PATH
 alias gz_prime='DRI_PRIME=1 gz sim'
 alias rviz2_prime='DRI_PRIME=1 ros2 run rviz2 rviz2'
 alias plotjuggler_prime='DRI_PRIME=1 ros2 run plotjuggler plotjuggler'
+
+# Go (user-local install, extracted from go1.27.3.linux-amd64.tar.gz)
+export PATH="$HOME/.local/go/bin:$PATH"
+
+# HP Victus fan control
+alias fanmax='victus-fan max'
+alias fanauto='victus-fan auto'
+alias fantoggle='victus-fan toggle'

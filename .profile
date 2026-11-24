@@ -29,3 +29,6 @@ fi
 
 # Added by Antigravity CLI installer
 export PATH="/home/karan/.local/bin:$PATH"
+
+# Go (user-local install, extracted from go1.27.3.linux-amd64.tar.gz)
+export PATH="$HOME/.local/go/bin:$PATH"
