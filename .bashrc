@@ -144,3 +144,4 @@ export PATH="$HOME/.local/go/bin:$PATH"
 alias fanmax='victus-fan max'
 alias fanauto='victus-fan auto'
 alias fantoggle='victus-fan toggle'
+export PATH="$HOME/.local/bin:$PATH"
