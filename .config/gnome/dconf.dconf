@@ -1,8 +1,8 @@
 [apps/update-manager]
 check-new-release-ignore='resolute'
 first-run=false
-launch-count=18
-launch-time=int64 1793418385
+launch-count=21
+launch-time=int64 1795793414
 show-details=true
 window-height=400
 window-width=555
@@ -15,7 +15,7 @@ sort-enabled-first=true
 width=360
 
 [com/ubuntu/update-notifier]
-release-check-time=uint32 1793855398
+release-check-time=uint32 1796288146
 
 [net/launchpad/plank/docks/dock1]
 dock-items=['thunderbird_thunderbird.dockitem', 'org.remmina.Remmina.dockitem', 'org.gnome.eog.dockitem', 'org.gnome.Calendar.dockitem', 'org.gnome.Totem.dockitem', 'app.zen_browser.zen.dockitem', 'org.gnome.Totem-1.dockitem']
@@ -29,6 +29,9 @@ capture-mode='video'
 is-maximized=false
 window-height=640
 window-width=800
+
+[org/gnome/TextEditor]
+last-save-directory='file:///home/karan/Downloads'
 
 [org/gnome/Totem]
 active-plugins=['screensaver', 'variable-rate', 'recent', 'open-directory', 'vimeo', 'skipto', 'mpris', 'autoload-subtitles', 'screenshot', 'rotation', 'movie-properties', 'save-file', 'apple-trailers']
@@ -63,12 +66,12 @@ panel-id='world'
 size=(870, 690)
 
 [org/gnome/control-center]
-last-panel='ubuntu'
+last-panel='wifi'
 window-state=(980, 640, true)
 
 [org/gnome/deja-dup]
 backend='google'
-prompt-check='2026-10-14T12:02:10.918008Z'
+prompt-check='2026-11-14T04:50:27.669993Z'
 
 [org/gnome/desktop/a11y/magnifier]
 mag-factor=32.0
@@ -89,8 +92,8 @@ translate=true
 [org/gnome/desktop/background]
 color-shading-type='solid'
 picture-options='zoom'
-picture-uri='file:///home/karan/.local/share/backgrounds/2026-10-25-10-46-07-Slate_Mac.png'
-picture-uri-dark='file:///home/karan/.local/share/backgrounds/2026-10-25-10-46-07-Slate_Mac.png'
+picture-uri='file:///home/karan/.local/share/backgrounds/StarrySur-Mac.jpg'
+picture-uri-dark='file:///home/karan/.local/share/backgrounds/StarrySur-Mac.jpg'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
@@ -100,14 +103,15 @@ xkb-options=@as []
 
 [org/gnome/desktop/interface]
 color-scheme='prefer-dark'
-cursor-theme='DMZ-Black'
+cursor-size=24
+cursor-theme='WhiteSur-cursors'
 document-font-name='SF Pro Display 11'
 enable-animations=true
 font-name='SF Pro Display 11'
 gtk-key-theme='Default'
 gtk-theme='WhiteSur-Dark'
-icon-theme='Yaru-blue'
-monospace-font-name='Monospace 11'
+icon-theme='WhiteSur-dark'
+monospace-font-name='SF Mono 11'
 show-battery-percentage=true
 
 [org/gnome/desktop/media-handling]
@@ -186,7 +190,7 @@ view-only=false
 [org/gnome/desktop/screensaver]
 color-shading-type='solid'
 picture-options='zoom'
-picture-uri='file:///home/karan/.local/share/backgrounds/2026-10-25-10-46-07-Slate_Mac.png'
+picture-uri='file:///home/karan/.local/share/backgrounds/StarrySur-Mac.jpg'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
@@ -194,7 +198,7 @@ secondary-color='#000000000000'
 sort-order=['org.gnome.Contacts.desktop', 'org.gnome.Documents.desktop', 'org.gnome.Nautilus.desktop']
 
 [org/gnome/desktop/session]
-idle-delay=uint32 900
+idle-delay=uint32 0
 
 [org/gnome/desktop/sound]
 allow-volume-above-100-percent=true
@@ -203,7 +207,7 @@ theme-name='bigsur'
 
 [org/gnome/desktop/wm/keybindings]
 close=['<Super>q']
-show-desktop=@as []
+show-desktop=['XF86Launch2']
 switch-to-workspace-1=['<Super>1']
 switch-to-workspace-2=['<Super>2']
 switch-to-workspace-3=['<Super>3']
@@ -213,6 +217,8 @@ switch-to-workspace-4=['<Super>4']
 auto-raise=false
 button-layout='close,minimize,maximize:'
 focus-mode='sloppy'
+theme='WhiteSur-Dark'
+titlebar-font='SF Pro Display Semibold 11'
 
 [org/gnome/evince]
 document-directory=@ms nothing
@@ -225,11 +231,11 @@ enable-spellchecking=true
 fullscreen=false
 inverted-colors=false
 show-sidebar=true
-sidebar-page='thumbnails'
-sidebar-size=423
+sidebar-page='links'
+sidebar-size=354
 sizing-mode='free'
-window-ratio=(1.2233186073069744, 0.74506454062262717)
-zoom=0.73723114438883008
+window-ratio=(1.4836601307189543, 1.2171717171717171)
+zoom=0.84538834753776271
 
 [org/gnome/evolution-data-server]
 migrated=true
@@ -247,7 +253,7 @@ window-size=(-1, -1)
 
 [org/gnome/file-roller/listing]
 list-mode='as-folder'
-name-column-width=65
+name-column-width=71
 show-path=false
 sort-method='name'
 sort-type='ascending'
@@ -268,7 +274,7 @@ size=(900, 700)
 state=87168
 
 [org/gnome/gnome-system-monitor]
-current-tab='processes'
+current-tab='resources'
 maximized=true
 show-dependencies=false
 show-whose-processes='user'
@@ -284,14 +290,19 @@ col-5-visible=true
 col-5-width=216
 col-6-visible=true
 col-6-width=0
-columns-order=[5]
+columns-order=[6]
 sort-col=5
 sort-order=0
 
 [org/gnome/mutter]
+edge-tiling=false
 experimental-features=['x11-randr-fractional-scaling']
 overlay-key='Super_L'
 workspaces-only-on-primary=false
+
+[org/gnome/mutter/keybindings]
+toggle-tiled-left=@as []
+toggle-tiled-right=@as []
 
 [org/gnome/nautilus/preferences]
 default-folder-viewer='icon-view'
@@ -331,10 +342,10 @@ ignore-ca-cert=true
 ignore-phase2-ca-cert=false
 
 [org/gnome/portal/filechooser/app.zen_browser.zen]
-last-folder-path='/media/karan/Stuff/Coding files/VIT-syllabus/C'
+last-folder-path='/home/karan'
 
 [org/gnome/portal/filechooser/code]
-last-folder-path='/media/karan/Stuff/Coding files/VIT-syllabus/C'
+last-folder-path='/media/karan/Stuff/Coding files/Extras/RustProj1'
 
 [org/gnome/portal/filechooser/org.freecad.FreeCAD]
 last-folder-path='/home/karan/vectorbots/sim/vector_description/meshes'
@@ -375,12 +386,13 @@ locations=['file:///home/karan/Music']
 
 [org/gnome/settings-daemon/plugins/color]
 night-light-enabled=false
+night-light-schedule-automatic=false
 night-light-temperature=uint32 1700
 
 [org/gnome/settings-daemon/plugins/media-keys]
 calculator=['Calculator']
 control-center=['<Super>s']
-custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/']
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/']
 decrease-text-size=['<Control>KP_Subtract']
 home=['<Super>e']
 increase-text-size=['<Control>KP_Add']
@@ -399,16 +411,21 @@ binding='<Super>c'
 command='code'
 name='Open VSCode'
 
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1]
+binding='<Super>f'
+command='/usr/local/bin/victus-fan-menu'
+name='HP Victus Fan Slider'
+
 [org/gnome/settings-daemon/plugins/power]
 sleep-inactive-ac-timeout=3600
 sleep-inactive-ac-type='nothing'
 
 [org/gnome/shell]
-app-picker-layout=[{'software-properties-drivers.desktop': <{'position': <0>}>, 'org.gnome.Calendar.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Snapshot.desktop': <{'position': <3>}>, 'org.gnome.Totem.desktop': <{'position': <4>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <5>}>, 'org.gnome.Calculator.desktop': <{'position': <6>}>, 'htop.desktop': <{'position': <7>}>, 'simple-scan.desktop': <{'position': <8>}>, 'org.gnome.Settings.desktop': <{'position': <9>}>, 'org.gnome.eog.desktop': <{'position': <10>}>, 'org.gnome.SystemMonitor.desktop': <{'position': <11>}>, 'org.gnome.Terminal.desktop': <{'position': <12>}>, 'gnome-language-selector.desktop': <{'position': <13>}>, 'libreoffice-startcenter.desktop': <{'position': <14>}>, 'libreoffice-calc.desktop': <{'position': <15>}>, 'libreoffice-draw.desktop': <{'position': <16>}>, 'libreoffice-impress.desktop': <{'position': <17>}>, 'libreoffice-math.desktop': <{'position': <18>}>, 'libreoffice-writer.desktop': <{'position': <19>}>, 'org.gnome.PowerStats.desktop': <{'position': <20>}>, 'org.gnome.DejaDup.desktop': <{'position': <21>}>, 'org.gnome.tweaks.desktop': <{'position': <22>}>, 'vim.desktop': <{'position': <23>}>}, {'display-im6.q16.desktop': <{'position': <0>}>, 'org.gnome.Rhythmbox3.desktop': <{'position': <1>}>, 'org.gnome.Shotwell.desktop': <{'position': <2>}>, 'software-properties-gtk.desktop': <{'position': <3>}>, 'update-manager.desktop': <{'position': <4>}>, 'gnome-session-properties.desktop': <{'position': <5>}>, 'usb-creator-gtk.desktop': <{'position': <6>}>, 'org.gnome.TextEditor.desktop': <{'position': <7>}>, 'transmission-gtk.desktop': <{'position': <8>}>, 'yelp.desktop': <{'position': <9>}>, 'org.gnome.FileRoller.desktop': <{'position': <10>}>, 'org.gnome.seahorse.Application.desktop': <{'position': <11>}>, 'org.gnome.GTK4ThemeSwitcher.desktop': <{'position': <12>}>, 'org.gnome.baobab.desktop': <{'position': <13>}>, 'org.gnome.Evince.desktop': <{'position': <14>}>, 'org.gnome.Characters.desktop': <{'position': <15>}>, 'org.gnome.DiskUtility.desktop': <{'position': <16>}>, 'org.gnome.font-viewer.desktop': <{'position': <17>}>, 'org.gnome.Logs.desktop': <{'position': <18>}>, 'nm-connection-editor.desktop': <{'position': <19>}>, 'gvim.desktop': <{'position': <20>}>, 'mpv.desktop': <{'position': <21>}>}]
+app-picker-layout=[{'software-properties-drivers.desktop': <{'position': <0>}>, 'org.gnome.Calendar.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Snapshot.desktop': <{'position': <3>}>, 'org.gnome.Totem.desktop': <{'position': <4>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <5>}>, 'org.gnome.Calculator.desktop': <{'position': <6>}>, 'htop.desktop': <{'position': <7>}>, 'simple-scan.desktop': <{'position': <8>}>, 'org.gnome.eog.desktop': <{'position': <9>}>, 'org.gnome.SystemMonitor.desktop': <{'position': <10>}>, 'gnome-language-selector.desktop': <{'position': <11>}>, 'libreoffice-startcenter.desktop': <{'position': <12>}>, 'libreoffice-draw.desktop': <{'position': <13>}>, 'libreoffice-math.desktop': <{'position': <14>}>, 'org.gnome.PowerStats.desktop': <{'position': <15>}>, 'org.gnome.DejaDup.desktop': <{'position': <16>}>, 'org.gnome.tweaks.desktop': <{'position': <17>}>, 'vim.desktop': <{'position': <18>}>, 'victus-fan-menu.desktop': <{'position': <19>}>, 'postman.desktop': <{'position': <20>}>, 'antigravity.desktop': <{'position': <21>}>, 'mpv.desktop': <{'position': <22>}>, 'display-im6.q16.desktop': <{'position': <23>}>}, {'org.gnome.Rhythmbox3.desktop': <{'position': <0>}>, 'org.gnome.Shotwell.desktop': <{'position': <1>}>, 'software-properties-gtk.desktop': <{'position': <2>}>, 'update-manager.desktop': <{'position': <3>}>, 'gnome-session-properties.desktop': <{'position': <4>}>, 'usb-creator-gtk.desktop': <{'position': <5>}>, 'org.gnome.TextEditor.desktop': <{'position': <6>}>, 'transmission-gtk.desktop': <{'position': <7>}>, 'yelp.desktop': <{'position': <8>}>, 'org.gnome.FileRoller.desktop': <{'position': <9>}>, 'org.gnome.seahorse.Application.desktop': <{'position': <10>}>, 'org.gnome.GTK4ThemeSwitcher.desktop': <{'position': <11>}>, 'org.gnome.baobab.desktop': <{'position': <12>}>, 'org.gnome.Evince.desktop': <{'position': <13>}>, 'org.gnome.Characters.desktop': <{'position': <14>}>, 'org.gnome.DiskUtility.desktop': <{'position': <15>}>, 'org.gnome.font-viewer.desktop': <{'position': <16>}>, 'org.gnome.Logs.desktop': <{'position': <17>}>, 'nm-connection-editor.desktop': <{'position': <18>}>, 'gvim.desktop': <{'position': <19>}>}]
 disable-extension-version-validation=true
-disabled-extensions=['wack-lockscreen-clock@rinzler69-wastaken.github.com', 'ubuntu-dock@ubuntu.com', 'background-logo@fedorahosted.org', 'MacPeek@gamalsherif1.github.io', 'compiz-windows-effect@hermes83.github.com', 'rounded-window-corners@fxgn', 'tiling-assistant@ubuntu.com', 'ding@rastersoft.com']
-enabled-extensions=['dash-to-dock@micxgx.gmail.com', 'dock-from-dash@fthx', 'lockscreen-extension@pratap.fastmail.fm', 'dash-to-dock-workaround@popov895.ukr.net', 'just-perfection-desktop@just-perfection', 'tilingshell@ferrarodomenico.com', 'caffeine@patapon.info', 'azclock@azclock.gitlab.com', 'immich-wallpaper@nokichan.github.io', 'shaderpaper@fogyverse.in', 'Move_Clock@rmy.pobox.com', 'dash2dock-lite@icedman.github.com', 'screensaver@rmacordeiro', 'wack-shell@rinzler69-wastaken.github.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'logomenu@aryan_k', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'top-bar-organizer@julian.gse.jsts.xyz', 'hotedge@jonathan.jdoda.ca', 'fullscreen-hot-corner@sorrow.about.alice.pm.me', 'show-desktop-hot-corner@jvjacq.com', 'blur-my-shell@aunetx', 'rounded-windows@marcosgt.github.io', 'runcat@kolesnikov.se', 'cputemp@tdolan21.github.io', 'fw-fanctrl@ayuso.me']
-favorite-apps=['app.zen_browser.zen.desktop', 'code.desktop', 'org.gnome.Nautilus.desktop']
+disabled-extensions=['MacPeek@gamalsherif1.github.io', 'Move_Clock@rmy.pobox.com', 'azclock@azclock.gitlab.com', 'background-logo@fedorahosted.org', 'caffeine@patapon.info', 'dash-to-dock-workaround@popov895.ukr.net', 'dash-to-dock@micxgx.gmail.com', 'dock-from-dash@fthx', 'fullscreen-hot-corner@sorrow.about.alice.pm.me', 'fw-fanctrl@ayuso.me', 'hotedge@jonathan.jdoda.ca', 'immich-wallpaper@nokichan.github.io', 'lockscreen-extension@pratap.fastmail.fm', 'rocm-gpu-monitor@VexroFR.github.com', 'rounded-window-corners@fxgn', 'screensaver@rmacordeiro', 'shaderpaper@fogyverse.in', 'tilingshell@ferrarodomenico.com', 'top-bar-organizer@julian.gse.jsts.xyz', 'ubuntu-dock@ubuntu.com', 'wack-lockscreen-clock@rinzler69-wastaken.github.com', 'wack-shell@rinzler69-wastaken.github.com']
+enabled-extensions=['just-perfection-desktop@just-perfection', 'dash2dock-lite@icedman.github.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'logomenu@aryan_k', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'show-desktop-hot-corner@jvjacq.com', 'blur-my-shell@aunetx', 'rounded-windows@marcosgt.github.io', 'search-light@icedman.github.com', 'Vitals@CoreCoding.com', 'runcat@kolesnikov.se', 'cputemp@tdolan21.github.io', 'tiling-assistant@ubuntu.com', 'ding@rastersoft.com', 'compiz-windows-effect@hermes83.github.com']
+favorite-apps=['org.gnome.Terminal.desktop', 'app.zen_browser.zen.desktop', 'code.desktop', 'org.gnome.Settings.desktop', 'org.gnome.Nautilus.desktop', 'libreoffice-impress.desktop', 'libreoffice-calc.desktop', 'libreoffice-writer.desktop']
 last-selected-power-profile='performance'
 welcome-dialog-last-shown-version='46.0'
 
@@ -448,9 +465,9 @@ font-size=32
 name='Date Label'
 
 [org/gnome/shell/extensions/blur-my-shell]
-pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'wave'>, 'id': <'effect_c3b25f2f-9369-4933-8a21-7e7f9c39d9f1'>, 'params': <@a{sv} {}>}>, <{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}}
+pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'wave'>, 'id': <'effect_c3b25f2f-9369-4933-8a21-7e7f9c39d9f1'>, 'params': <@a{sv} {}>}>, <{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}, 'pipeline_default_light': {'name': <'Default (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_default_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_default_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.5)>, 'blend_mode': <3>}>}>]>}}
 rounded-blur-found=false
-settings-version=8
+settings-version=10
 
 [org/gnome/shell/extensions/blur-my-shell/appfolder]
 pipeline='pipeline_default'
@@ -495,6 +512,7 @@ static-blur=false
 
 [org/gnome/shell/extensions/blur-my-shell/popup]
 pipeline='pipeline_default'
+screenshot-corner-radius=36
 
 [org/gnome/shell/extensions/blur-my-shell/screenshot]
 pipeline='pipeline_default'
@@ -616,10 +634,26 @@ keep-rounded-maximized=true
 skip-libadwaita-app=false
 
 [org/gnome/shell/extensions/runcat]
+custom-system-monitor-enabled=false
 displaying-items='character-and-percentage'
+invert-speed=false
 
 [org/gnome/shell/extensions/screensaver]
 background-photo-duration-seconds=10
+
+[org/gnome/shell/extensions/search-light]
+animation-speed=100.0
+blur-background=true
+blur-brightness=0.59999999999999998
+blur-sigma=30.0
+border-radius=7.0
+entry-font-size=1
+monitor-count=1
+preferred-monitor=0
+scale-height=0.14999999999999999
+scale-width=0.31
+shortcut-search=['<Super>x']
+show-panel-icon=true
 
 [org/gnome/shell/extensions/show-desktop-hot-corner]
 corner='top-left'
@@ -639,6 +673,7 @@ default-move-mode=0
 dynamic-keybinding-behavior=0
 import-layout-examples=false
 last-version-installed=46
+overridden-settings={'org.gnome.mutter.edge-tiling': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-left': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-right': <@mb nothing>}
 restore-window=['<Super>Down']
 search-popup-layout=@as []
 tile-bottom-half=['<Super>KP_2']
@@ -680,6 +715,29 @@ right-box-order=['tiling-assistant@leleat-on-github', 'appindicator-kstatusnotif
 [org/gnome/shell/extensions/user-theme]
 name='WhiteSur-Dark'
 
+[org/gnome/shell/extensions/vitals]
+battery-colors=@as []
+fan-colors=@as []
+gpu-colors=@as []
+hide-icons=false
+hot-sensors=['_memory_usage_']
+icon-style=1
+include-processor-cores=true
+include-static-gpu-info=false
+include-static-info=true
+memory-colors=@as []
+menu-centered=true
+position-in-panel=2
+processor-colors=@as []
+show-battery=true
+show-gpu=true
+storage-path='/dev/nvme /'
+system-colors=@as []
+temperature-colors=@as []
+update-time=1
+use-higher-precision=true
+use-processor-cpufreq=true
+
 [org/gnome/shell/extensions/wack-lockscreen-clock]
 lockscreen-mode='cupertino'
 
@@ -720,20 +778,23 @@ library-width=1024
 new-tab='<Primary><Shift>t'
 
 [org/gnome/terminal/legacy/profiles:]
-list=['b1dcc9dd-5262-4d8d-a863-c897e6d979b9', '7dec8847-4baa-4d2a-8d7f-5fe3a73bb1b3']
+default='7dec8847-4baa-4d2a-8d7f-5fe3a73bb1b3'
+list=['7dec8847-4baa-4d2a-8d7f-5fe3a73bb1b3']
 
 [org/gnome/terminal/legacy/profiles:/:7dec8847-4baa-4d2a-8d7f-5fe3a73bb1b3]
-font='Nimbus Mono PS 12'
-use-system-font=true
+background-color='#1E1E1E'
+font='SF Mono 11'
+foreground-color='#E6E6E6'
+login-shell=true
+palette=['#1E1E1E', '#FF6B68', '#A8CC8C', '#E5C07B', '#68A8E4', '#C678DD', '#56B6C2', '#E6E6E6', '#5C6370', '#FF8A85', '#C2E0A8', '#F0D197', '#8CC4F0', '#D9A0E8', '#7FD1DC', '#FFFFFF']
+use-custom-command=false
+use-system-font=false
+use-theme-colors=false
 visible-name='karan'
 
-[org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
-font='Ubuntu Mono 12'
-use-system-font=false
-
 [org/gtk/gtk4/settings/color-chooser]
-custom-colors=[(0.80000001192092896, 0.80000001192092896, 0.85000002384185791, 1.0)]
-selected-color=(true, 0.80000001192092896, 0.80000001192092896, 0.85000002384185791, 1.0)
+custom-colors=[(0.0, 0.0, 0.0, 0.25), (0.80000001192092896, 0.80000001192092896, 0.85000002384185791, 1.0)]
+selected-color=(true, 0.18039216101169586, 0.7607843279838562, 0.49411764740943909, 1.0)
 
 [org/gtk/gtk4/settings/file-chooser]
 date-format='regular'
