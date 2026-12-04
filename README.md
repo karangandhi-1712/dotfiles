@@ -63,6 +63,51 @@ referencing them at runtime.
 
 ---
 
+## Home directory layout
+
+XDG dirs follow the standard names and are **not** tracked (they hold personal
+data). The shape is:
+
+```
+~/
+├── dev/
+│   ├── ros2/              # scratch ROS 2 workspaces
+│   └── scripts/           # loose helper scripts (omen-key.sh lives here)
+├── Documents/
+│   ├── books/             # PDFs of books
+│   ├── notes/
+│   └── pdfs/
+├── Downloads/
+│   ├── archives/
+│   ├── documents/
+│   ├── installers/
+│   └── media/
+├── Pictures/
+│   ├── Camera/
+│   ├── Screenshots/
+│   └── Wallpapers/
+├── Videos/
+│   ├── Camera/
+│   └── Screencasts/
+├── Music/
+├── go/                    # GOPATH — do not move, Go expects ~/go
+├── VectorInternship/      # sourced by absolute path in .bashrc
+├── software-inventory/    # generated package inventories
+└── Postman/
+```
+
+Two directories must stay at their paths:
+
+- **`~/go`** is the default `GOPATH`. Moving it breaks `go install` targets.
+- **`~/VectorInternship`** is sourced by absolute path in `.bashrc`:
+  `source /home/karan/VectorInternship/vectorbot_in_warehouse/sim/install/setup.bash`
+
+Empty scaffold dirs hold a `README.md` placeholder so they survive copies and
+`git clean`. `~/dev/ros2` and `~/dev/scripts` are for new work; existing ROS 2
+workspaces stay in `~/VectorInternship` because of the `.bashrc` source line.
+
+---
+
 ## The macOS layer, concretely
 
 ### Fonts
