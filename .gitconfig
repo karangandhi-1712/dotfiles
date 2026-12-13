@@ -1,9 +1,18 @@
 [user]
 	name = karangandhi-1712
 	email = karananandgandhi@gmail.com
+	signingkey = /home/karan/.ssh/id_ed25519_signing.pub
 [credential "https://github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
+[url "git@github.com:"]
+	insteadOf = https://github.com/
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = /home/karan/.config/git/allowed_signers
