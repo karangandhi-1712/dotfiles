@@ -1,0 +1,328 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "skills": {
+    "find-skills": {
+      "commit": "48b26c69ffee94fe2208b77230204f5200d76a80",
+      "installedAt": "2026-12-03T17:06:29.980Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-12-03T17:06:29.980Z"
+    },
+    "firecrawl": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "6d02cafd21e4d1ca98d9c88162193b9289f067d4",
+      "skillPath": "core/firecrawl/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-agent": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "e7ec03456c628d66c281a4b77a06669e3b4fe928",
+      "skillPath": "core/firecrawl-agent/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-alexandria": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "d362ba82b118466c50d115a80ef25d2a41b4dc89",
+      "skillPath": "core/firecrawl-alexandria/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-business-contacts": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "26e1f06902cbbfcd618acd0c19f247225e093cc7",
+      "skillPath": "workflows/firecrawl-business-contacts/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-company-directories": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "c37b4f54ba1990e66a8cde656940c8174f2324e9",
+      "skillPath": "workflows/firecrawl-company-directories/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-competitive-intel": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "621cf8bfc72aa294a8cab334652a7b4bab6f9797",
+      "skillPath": "workflows/firecrawl-competitive-intel/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-crawl": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "1e71697f21b126821af836403992c5afcfc3804a",
+      "skillPath": "core/firecrawl-crawl/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-dashboard-reporting": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "3f9578025df4dc14c9c1b8e58eed9850679434b4",
+      "skillPath": "workflows/firecrawl-dashboard-reporting/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-deep-research": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "c36ab693dde6e4a7ad6d1fdf517425fa0312cadb",
+      "skillPath": "workflows/firecrawl-deep-research/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-demo-walkthrough": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "590a69155c6e905c964d9b7d9f7fb55935331fb5",
+      "skillPath": "workflows/firecrawl-demo-walkthrough/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-developer-index": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "5bd3a06d2f315079271a81f57429e2dd870a9ba8",
+      "skillPath": "core/firecrawl-developer-index/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-download": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "c382723b8da6bd8067ef2659176770deb4564c90",
+      "skillPath": "core/firecrawl-download/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-fantasy-sports": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "c8581f7cb639fbb1468f763ec1017ff1d48a7f60",
+      "skillPath": "workflows/firecrawl-fantasy-sports/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-interact": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "55a4727b9560a5da29c4ebd4cd8739080343a3b2",
+      "skillPath": "core/firecrawl-interact/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-job-postings": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "28da06614d692c27ba0c01f3d7550967732a2890",
+      "skillPath": "workflows/firecrawl-job-postings/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-knowledge-base": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "1f01565aef29a2de4786291008e071137809f25c",
+      "skillPath": "workflows/firecrawl-knowledge-base/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-knowledge-ingest": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "14ff51e00d6e0a0012bcc82107ebefe634441c95",
+      "skillPath": "workflows/firecrawl-knowledge-ingest/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-lead-gen": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "70b7a8e0c079682ed15c1d539a0d54f28105ae44",
+      "skillPath": "workflows/firecrawl-lead-gen/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-lead-research": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "432f7603abf466e416b3f5fd150bdb8b32d40c1b",
+      "skillPath": "workflows/firecrawl-lead-research/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-map": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "19930c256ae617c090f64881693b493fc1648d77",
+      "skillPath": "core/firecrawl-map/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-market-research": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "cfa64b4c5f64511a2c83eac1b458d9a3fa352afd",
+      "skillPath": "workflows/firecrawl-market-research/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-monitor": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "92795ee5eda262ea013bda853fbf065d4425fca3",
+      "skillPath": "core/firecrawl-monitor/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-parse": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "ac805f07d8d9fb611dd62fc4b30ccebd7998894f",
+      "skillPath": "core/firecrawl-parse/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-qa": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "a452161578d082377dafaea2d9ebb84980d34958",
+      "skillPath": "workflows/firecrawl-qa/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-research-index": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "b6017415252e01c124a83407792ca569f9d4bc5f",
+      "skillPath": "core/firecrawl-research-index/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-research-papers": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "e5eb417518493dd0f49763b36b6f34fafa7f84d9",
+      "skillPath": "workflows/firecrawl-research-papers/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-scrape": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "8d08944abdf8faccf922bdb738309d6d61b6c29f",
+      "skillPath": "core/firecrawl-scrape/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-search": {
+      "installedAt": "2026-12-03T17:00:12.124Z",
+      "skillFolderHash": "877000d0c260a00a8c537f4199031584d590aa25",
+      "skillPath": "core/firecrawl-search/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:12.124Z"
+    },
+    "firecrawl-seo-audit": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "cdfbaab8ee04f83f9008e68f0550f2a4e9430a91",
+      "skillPath": "workflows/firecrawl-seo-audit/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-shop": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "5b3dda27276f69aa6aacaa403c845457cdf5ee38",
+      "skillPath": "workflows/firecrawl-shop/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-website-design-clone": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "3f2deedde669d6f5c08b977907c95c48ce6d0cf7",
+      "skillPath": "workflows/firecrawl-website-design-clone/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "firecrawl-workflows": {
+      "installedAt": "2026-12-03T17:00:13.435Z",
+      "skillFolderHash": "b2c46fb0c4bf9c9408d00f38c0fec76e8419643c",
+      "skillPath": "workflows/firecrawl-workflows/SKILL.md",
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "updatedAt": "2026-12-03T17:00:13.435Z"
+    },
+    "grill-me": {
+      "commit": "1f8d61cb8488f474a657391d7d7bdb78a36642d7",
+      "installedAt": "2026-12-03T17:08:06.296Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-03T17:08:06.296Z"
+    },
+    "handoff": {
+      "commit": "1f8d61cb8488f474a657391d7d7bdb78a36642d7",
+      "installedAt": "2026-12-03T17:06:23.167Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-03T17:06:23.167Z"
+    }
+  },
+  "version": 3
+}

@@ -1,8 +1,15 @@
+[apps/seahorse/listing]
+keyrings-selected=['secret-service:///org/freedesktop/secrets/collection/login']
+
+[apps/seahorse/windows/key-manager]
+height=476
+width=600
+
 [apps/update-manager]
 check-new-release-ignore='resolute'
 first-run=false
-launch-count=21
-launch-time=int64 1795793414
+launch-count=24
+launch-time=int64 1797009891
 show-details=true
 window-height=400
 window-width=555
@@ -66,12 +73,18 @@ panel-id='world'
 size=(870, 690)
 
 [org/gnome/control-center]
-last-panel='background'
+last-panel='bluetooth'
 window-state=(980, 640, true)
 
 [org/gnome/deja-dup]
 backend='google'
 prompt-check='2026-11-14T04:50:27.669993Z'
+
+[org/gnome/desktop/a11y/applications]
+screen-magnifier-enabled=false
+
+[org/gnome/desktop/a11y/interface]
+high-contrast=false
 
 [org/gnome/desktop/a11y/magnifier]
 mag-factor=32.0
@@ -97,11 +110,16 @@ picture-uri-dark='file:///home/karan/.local/share/backgrounds/StarrySur-Mac.jpg'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
+[org/gnome/desktop/calendar]
+show-weekdate=true
+
 [org/gnome/desktop/input-sources]
 sources=[('xkb', 'us')]
 xkb-options=@as []
 
 [org/gnome/desktop/interface]
+clock-show-seconds=false
+clock-show-weekday=true
 color-scheme='prefer-dark'
 cursor-size=24
 cursor-theme='WhiteSur-cursors'
@@ -113,6 +131,7 @@ gtk-theme='WhiteSur-Dark'
 icon-theme='WhiteSur-dark'
 monospace-font-name='SF Mono 11'
 show-battery-percentage=true
+toolkit-accessibility=false
 
 [org/gnome/desktop/media-handling]
 autorun-never=true
@@ -232,10 +251,10 @@ fullscreen=false
 inverted-colors=false
 show-sidebar=true
 sidebar-page='links'
-sidebar-size=354
+sidebar-size=310
 sizing-mode='free'
 window-ratio=(1.4836601307189543, 1.2171717171717171)
-zoom=0.84538834753776271
+zoom=0.56245125095476189
 
 [org/gnome/evolution-data-server]
 migrated=true
@@ -290,7 +309,7 @@ col-5-visible=true
 col-5-width=216
 col-6-visible=true
 col-6-width=0
-columns-order=[6]
+columns-order=[5]
 sort-col=5
 sort-order=0
 
@@ -342,10 +361,10 @@ ignore-ca-cert=true
 ignore-phase2-ca-cert=false
 
 [org/gnome/portal/filechooser/app.zen_browser.zen]
-last-folder-path='/home/karan'
+last-folder-path='/home/karan/Documents'
 
 [org/gnome/portal/filechooser/code]
-last-folder-path='/media/karan/Stuff/Coding files/Extras/RustProj1'
+last-folder-path='/media/karan/Stuff/Coding files/Extras/Rust'
 
 [org/gnome/portal/filechooser/org.freecad.FreeCAD]
 last-folder-path='/home/karan/vectorbots/sim/vector_description/meshes'
@@ -421,12 +440,12 @@ sleep-inactive-ac-timeout=3600
 sleep-inactive-ac-type='nothing'
 
 [org/gnome/shell]
-app-picker-layout=[{'software-properties-drivers.desktop': <{'position': <0>}>, 'org.gnome.Calendar.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Snapshot.desktop': <{'position': <3>}>, 'org.gnome.Totem.desktop': <{'position': <4>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <5>}>, 'org.gnome.Calculator.desktop': <{'position': <6>}>, 'htop.desktop': <{'position': <7>}>, 'simple-scan.desktop': <{'position': <8>}>, 'org.gnome.eog.desktop': <{'position': <9>}>, 'org.gnome.SystemMonitor.desktop': <{'position': <10>}>, 'gnome-language-selector.desktop': <{'position': <11>}>, 'libreoffice-startcenter.desktop': <{'position': <12>}>, 'libreoffice-draw.desktop': <{'position': <13>}>, 'libreoffice-math.desktop': <{'position': <14>}>, 'org.gnome.PowerStats.desktop': <{'position': <15>}>, 'org.gnome.DejaDup.desktop': <{'position': <16>}>, 'org.gnome.tweaks.desktop': <{'position': <17>}>, 'vim.desktop': <{'position': <18>}>, 'victus-fan-menu.desktop': <{'position': <19>}>, 'postman.desktop': <{'position': <20>}>, 'antigravity.desktop': <{'position': <21>}>, 'mpv.desktop': <{'position': <22>}>, 'display-im6.q16.desktop': <{'position': <23>}>}, {'org.gnome.Rhythmbox3.desktop': <{'position': <0>}>, 'org.gnome.Shotwell.desktop': <{'position': <1>}>, 'software-properties-gtk.desktop': <{'position': <2>}>, 'update-manager.desktop': <{'position': <3>}>, 'gnome-session-properties.desktop': <{'position': <4>}>, 'usb-creator-gtk.desktop': <{'position': <5>}>, 'org.gnome.TextEditor.desktop': <{'position': <6>}>, 'transmission-gtk.desktop': <{'position': <7>}>, 'yelp.desktop': <{'position': <8>}>, 'org.gnome.FileRoller.desktop': <{'position': <9>}>, 'org.gnome.seahorse.Application.desktop': <{'position': <10>}>, 'org.gnome.GTK4ThemeSwitcher.desktop': <{'position': <11>}>, 'org.gnome.baobab.desktop': <{'position': <12>}>, 'org.gnome.Evince.desktop': <{'position': <13>}>, 'org.gnome.Characters.desktop': <{'position': <14>}>, 'org.gnome.DiskUtility.desktop': <{'position': <15>}>, 'org.gnome.font-viewer.desktop': <{'position': <16>}>, 'org.gnome.Logs.desktop': <{'position': <17>}>, 'nm-connection-editor.desktop': <{'position': <18>}>, 'gvim.desktop': <{'position': <19>}>}]
+app-picker-layout=[{'software-properties-drivers.desktop': <{'position': <0>}>, 'org.gnome.Calendar.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Snapshot.desktop': <{'position': <3>}>, 'org.gnome.Totem.desktop': <{'position': <4>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <5>}>, 'org.gnome.Calculator.desktop': <{'position': <6>}>, 'htop.desktop': <{'position': <7>}>, 'simple-scan.desktop': <{'position': <8>}>, 'org.gnome.eog.desktop': <{'position': <9>}>, 'org.gnome.SystemMonitor.desktop': <{'position': <10>}>, 'gnome-language-selector.desktop': <{'position': <11>}>, 'libreoffice-startcenter.desktop': <{'position': <12>}>, 'libreoffice-draw.desktop': <{'position': <13>}>, 'libreoffice-math.desktop': <{'position': <14>}>, 'org.gnome.PowerStats.desktop': <{'position': <15>}>, 'org.gnome.DejaDup.desktop': <{'position': <16>}>, 'org.gnome.tweaks.desktop': <{'position': <17>}>, 'vim.desktop': <{'position': <18>}>, 'victus-fan-menu.desktop': <{'position': <19>}>, 'postman.desktop': <{'position': <20>}>, 'mpv.desktop': <{'position': <21>}>, 'display-im6.q16.desktop': <{'position': <22>}>, 'gvim.desktop': <{'position': <23>}>}, {'org.gnome.Rhythmbox3.desktop': <{'position': <0>}>, 'org.gnome.Shotwell.desktop': <{'position': <1>}>, 'software-properties-gtk.desktop': <{'position': <2>}>, 'update-manager.desktop': <{'position': <3>}>, 'gnome-session-properties.desktop': <{'position': <4>}>, 'usb-creator-gtk.desktop': <{'position': <5>}>, 'org.gnome.TextEditor.desktop': <{'position': <6>}>, 'transmission-gtk.desktop': <{'position': <7>}>, 'yelp.desktop': <{'position': <8>}>, 'org.gnome.FileRoller.desktop': <{'position': <9>}>, 'org.gnome.seahorse.Application.desktop': <{'position': <10>}>, 'org.gnome.GTK4ThemeSwitcher.desktop': <{'position': <11>}>, 'org.gnome.baobab.desktop': <{'position': <12>}>, 'org.gnome.Evince.desktop': <{'position': <13>}>, 'org.gnome.Characters.desktop': <{'position': <14>}>, 'org.gnome.DiskUtility.desktop': <{'position': <15>}>, 'org.gnome.font-viewer.desktop': <{'position': <16>}>, 'org.gnome.Logs.desktop': <{'position': <17>}>, 'nm-connection-editor.desktop': <{'position': <18>}>}]
 disable-extension-version-validation=true
 disabled-extensions=['MacPeek@gamalsherif1.github.io', 'hotedge@jonathan.jdoda.ca', 'ubuntu-dock@ubuntu.com']
-enabled-extensions=['just-perfection-desktop@just-perfection', 'dash2dock-lite@icedman.github.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'logomenu@aryan_k', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'show-desktop-hot-corner@jvjacq.com', 'blur-my-shell@aunetx', 'rounded-windows@marcosgt.github.io', 'search-light@icedman.github.com', 'Vitals@CoreCoding.com', 'runcat@kolesnikov.se', 'cputemp@tdolan21.github.io', 'tiling-assistant@ubuntu.com', 'ding@rastersoft.com', 'compiz-windows-effect@hermes83.github.com']
+enabled-extensions=['just-perfection-desktop@just-perfection', 'dash2dock-lite@icedman.github.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'logomenu@aryan_k', 'compiz-alike-magic-lamp-effect@hermes83.github.com', 'show-desktop-hot-corner@jvjacq.com', 'blur-my-shell@aunetx', 'rounded-windows@marcosgt.github.io', 'search-light@icedman.github.com', 'runcat@kolesnikov.se', 'cputemp@tdolan21.github.io', 'tiling-assistant@ubuntu.com', 'ding@rastersoft.com', 'compiz-windows-effect@hermes83.github.com', 'Vitals@CoreCoding.com']
 favorite-apps=['org.gnome.Terminal.desktop', 'app.zen_browser.zen.desktop', 'code.desktop', 'org.gnome.Settings.desktop', 'org.gnome.Nautilus.desktop', 'libreoffice-impress.desktop', 'libreoffice-calc.desktop', 'libreoffice-writer.desktop']
-last-selected-power-profile='power-saver'
+last-selected-power-profile='performance'
 welcome-dialog-last-shown-version='46.0'
 
 [org/gnome/shell/app-switcher]
@@ -643,7 +662,7 @@ battery-colors=@as []
 fan-colors=@as []
 gpu-colors=@as []
 hide-icons=false
-hot-sensors=['_memory_usage_']
+hot-sensors=['_memory_usage_', '_storage_free_%_', '__fan_max__']
 icon-style=1
 include-processor-cores=true
 include-static-gpu-info=false
@@ -654,7 +673,7 @@ position-in-panel=2
 processor-colors=@as []
 show-battery=true
 show-gpu=true
-storage-path='/dev/nvme /'
+storage-path='/'
 system-colors=@as []
 temperature-colors=@as []
 update-time=1
@@ -719,7 +738,7 @@ selected-color=(true, 0.18039216101169586, 0.7607843279838562, 0.494117647409439
 [org/gtk/gtk4/settings/file-chooser]
 date-format='regular'
 location-mode='path-bar'
-show-hidden=false
+show-hidden=true
 sidebar-width=140
 sort-column='name'
 sort-directories-first=true

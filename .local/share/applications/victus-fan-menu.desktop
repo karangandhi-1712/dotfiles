@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Victus Fan Control (Slider)
+GenericName=Fan Control
+Comment=Adjust HP Victus fan mode with a slider
+Exec=/usr/local/bin/victus-fan-menu
+Icon=preferences-system-power
+Terminal=false
+Categories=System;
+Keywords=fan;victus;cooling;rpm;hp;
+StartupNotify=false

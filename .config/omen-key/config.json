@@ -1,0 +1,9 @@
+{
+  "accelerator": "XF86Launch2",
+  "action": "show-desktop",
+  "apps": {
+    "vscode": "code",
+    "files": "nautilus",
+    "terminal": "gnome-terminal"
+  }
+}

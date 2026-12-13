@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Postman
+Exec=/home/karan/.local/opt/Postman/Postman %U
+Terminal=false
+Type=Application
+Icon=postman
+StartupWMClass=Postman
+Comment=API platform for building and using APIs
+MimeType=x-scheme-handler/postman;
+Categories=Development;

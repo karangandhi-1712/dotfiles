@@ -40,6 +40,6 @@
   "terminal.integrated.smoothScrolling": true,
   "workbench.fontAliasing": "antialiased",
   "terminal.integrated.fontFamily": "monospace",
-  "workbench.colorTheme": "Nord",
-  "chat.mcp.gallery.enabled": true
+  "chat.mcp.gallery.enabled": true,
+  "chat.disableAIFeatures": true
 }
